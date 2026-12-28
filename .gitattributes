@@ -1,2 +1,4 @@
 *.umap binary
 *.uasset binary
+Assets/PixiuJade/Content/Environment/Meshes/Textures/SM_Textures/T_Pixiu_Jade_Statue_Field_VT.uasset filter=lfs diff=lfs merge=lfs -text
+Assets/PixiuJade/Content/Environment/Meshes/Props/SM_Pixiu_Jade_Statue.uasset filter=lfs diff=lfs merge=lfs -text

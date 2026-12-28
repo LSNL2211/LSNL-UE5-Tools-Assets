@@ -4,7 +4,7 @@
 
 [玉貔貅 · UE 5.1.1](Assets/PixiuJade/README.md) 包含四款玉石材质实例、母材质、配套次表面散射配置和一个布光展示关卡。
 
-打开 `Assets/PixiuJade/PixiuJade.uproject`，参阅[材质使用说明](Assets/PixiuJade/材质使用说明.md)切换玉色和调整透光。
+克隆前请安装 Git LFS，克隆后运行 `git lfs pull` 获取网格与玉石纹理。打开 `Assets/PixiuJade/PixiuJade.uproject`，参阅[材质使用说明](Assets/PixiuJade/材质使用说明.md)切换玉色和调整透光。
 
 ## 目录与许可
 
