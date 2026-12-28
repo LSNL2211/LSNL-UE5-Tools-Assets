@@ -8,6 +8,8 @@
 
 ## 目录与许可
 
-独立资产工程放在 `Assets/`，插件和工具放在 `Tools/`。各项目的授权分别见对应目录下的说明。
+独立资产工程放在 `Assets/`，插件和工具放在 `Tools/`。
+
+[LSNL](https://github.com/LSNL2211/LSNL-UE5-Tools-Assets) 的原创内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，允许署名后修改、分享和商用。分发时请附上来源与许可链接，并注明改动。详见[许可与署名示例](LICENSE.md)。
 
 貔貅模型由 [mofashi](https://sketchfab.com/3d-models/pixiu-a-creature-from-chinese-mythology-1bbcd0150dc54748b2e5cb290f88c49c) 创作，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。已转换格式、修正局部切线、设置顶点色并替换材质与灯光。

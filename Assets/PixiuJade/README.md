@@ -21,6 +21,10 @@
 
 保留 Content/Environment 层级，复制前检查同名文件。在目标工程启用虚拟纹理支持并重启编辑器。渲染参数可对照 Config/DefaultEngine.ini，按需合并。无需原工程 C++ 模块。已保留贴图数据，重新导入时请自行指定本机源文件。
 
+## 原创内容许可
+
+[LSNL](https://github.com/LSNL2211/LSNL-UE5-Tools-Assets) 的原创内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，允许署名后修改、分享和商用。分发时请附上来源与许可链接，并注明改动。
+
 ## 模型署名
 
-[Pixiu, a creature from Chinese mythology](https://sketchfab.com/3d-models/pixiu-a-creature-from-chinese-mythology-1bbcd0150dc54748b2e5cb290f88c49c) 由 mofashi 创作，模型采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本项目转换了模型格式、修正局部切线、设置顶点色并替换材质与灯光。此许可仅指模型。单独分发 Content 时请一并保留署名与许可链接。
+[Pixiu, a creature from Chinese mythology](https://sketchfab.com/3d-models/pixiu-a-creature-from-chinese-mythology-1bbcd0150dc54748b2e5cb290f88c49c) 由 mofashi 创作，模型采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本项目转换了模型格式、修正局部切线、设置顶点色并替换材质与灯光。该模型的署名独立于 LSNL 的原创内容。单独分发 Content 时请一并保留署名与许可链接。
