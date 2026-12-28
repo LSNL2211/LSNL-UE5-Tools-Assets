@@ -1,0 +1,11 @@
+/Saved/
+/Intermediate/
+/Binaries/
+/DerivedDataCache/
+/.vs/
+/.idea/
+*.sln
+*.suo
+*.VC.db
+/Content/Developers/
+/Content/Collections/
